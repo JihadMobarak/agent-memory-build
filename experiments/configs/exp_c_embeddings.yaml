@@ -1,0 +1,43 @@
+name: "Ablation C: Embedding Models"
+description: "Comparing small vs large embedding models"
+
+base_config:
+  corpus:
+    path: "data/corpus"
+
+  chunking:
+    strategy: "fixed"
+    size: 512
+    overlap: 50
+
+  retrieval:
+    top_k: 5
+    vector_store_path: "./chroma_db_c"
+
+  memory:
+    stm:
+      enabled: true
+      max_tokens: 2000
+      strategy: "rolling"
+
+    ltm:
+      enabled: true
+      storage_path: "ltm_c.db"
+
+    entity:
+      enabled: true
+      storage_path: "entities_c.json"
+
+  agent:
+    model: "claude-sonnet-4-20250514"
+    max_tokens: 1500
+    temperature: 0.0
+
+configs:
+  - name: "small_model_minilm"
+    embeddings:
+      model: "all-MiniLM-L6-v2"
+
+  - name: "large_model_mpnet"
+    embeddings:
+      model: "all-mpnet-base-v2"

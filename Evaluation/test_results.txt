@@ -1,0 +1,20 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.0, pytest-9.0.1, pluggy-1.6.0 -- /Library/Frameworks/Python.framework/Versions/3.12/bin/python3.12
+cachedir: .pytest_cache
+rootdir: /Users/jihadmobarak/Desktop/University/Fall IV - (2025-26)/EECE_503P/Assignments/Asst6/agent-memory
+plugins: anyio-4.11.0
+collecting ... collected 11 items
+
+tests/test_memory.py::TestShortTermMemory::test_stm_rolling_buffer PASSED [  9%]
+tests/test_memory.py::TestShortTermMemory::test_stm_clear PASSED         [ 18%]
+tests/test_memory.py::TestShortTermMemory::test_stm_stats PASSED         [ 27%]
+tests/test_memory.py::TestLongTermMemory::test_ltm_persistence PASSED    [ 36%]
+tests/test_memory.py::TestLongTermMemory::test_ltm_write_policy PASSED   [ 45%]
+tests/test_memory.py::TestLongTermMemory::test_ltm_retrieval PASSED      [ 54%]
+tests/test_memory.py::TestEntityMemory::test_entity_add_and_retrieve PASSED [ 63%]
+tests/test_memory.py::TestEntityMemory::test_entity_relations PASSED     [ 72%]
+tests/test_memory.py::TestEntityMemory::test_entity_stats PASSED         [ 81%]
+tests/test_agent.py::TestConfigLoading::test_load_config PASSED          [ 90%]
+tests/test_agent.py::TestConfigLoading::test_load_nonexistent_config PASSED [100%]
+
+============================= 11 passed in 17.81s ==============================

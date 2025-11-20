@@ -1,0 +1,49 @@
+# Default configuration
+
+corpus:
+  path: "data/corpus"
+
+chunking:
+  strategy: "fixed"  # or "recursive"
+  size: 512
+  overlap: 50
+
+embeddings:
+  model: "all-MiniLM-L6-v2"  # or "all-mpnet-base-v2"
+
+retrieval:
+  top_k: 5
+  vector_store_path: "./chroma_db"
+
+memory:
+  stm:
+    enabled: true
+    max_tokens: 2000
+    strategy: "rolling"  # or "summarization"
+
+  ltm:
+    enabled: true
+    storage_path: "ltm.db"
+    write_policy:
+      salience_threshold: 0.7
+      save_successful: true
+      max_facts_per_session: 50
+
+  entity:
+    enabled: true
+    storage_path: "entities.json"
+
+agent:
+  model: "claude-sonnet-4-20250514"
+  max_tokens: 1500
+  temperature: 0.0  # Deterministic for reproducibility
+
+evaluation:
+  questions_path: "data/questions.json"
+  gold_answers_path: "data/gold_answers.json"
+  metrics:
+    - "hit_rate@5"
+    - "mrr"
+    - "semantic_similarity"
+    - "latency"
+    - "cost"

@@ -1,0 +1,17 @@
+Natural Language Processing Basics
+
+NLP is a branch of AI that deals with the interaction between computers and human language. It enables machines to understand, interpret, and generate human language.
+
+Core Tasks:
+- Tokenization: Breaking text into words/phrases
+- Part-of-speech tagging: Identifying word types
+- Named entity recognition: Finding people, places, organizations
+- Sentiment analysis: Determining emotional tone
+- Machine translation: Converting between languages
+
+Techniques include:
+- Rule-based methods: Using linguistic rules
+- Statistical methods: Using probability and patterns
+- Neural methods: Using deep learning models
+
+Modern NLP relies heavily on transformer models like BERT and GPT.

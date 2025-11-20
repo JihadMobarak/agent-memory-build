@@ -1,0 +1,21 @@
+Data Science Workflow
+
+Data science combines statistics, mathematics, and programming to extract insights from data.
+
+The typical workflow:
+1. Define Problem: Understand business objectives
+2. Collect Data: Gather relevant information
+3. Explore Data: Analyze patterns and distributions
+4. Prepare Data: Clean and transform
+5. Model: Build predictive or descriptive models
+6. Evaluate: Assess model performance
+7. Deploy: Put model into production
+8. Monitor: Track performance over time
+
+Tools include Python, R, SQL, and visualization libraries like Matplotlib and Tableau.
+
+Key metrics:
+- Accuracy: Percentage of correct predictions
+- Precision: True positives / (true positives + false positives)
+- Recall: True positives / (true positives + false negatives)
+- F1 Score: Harmonic mean of precision and recall

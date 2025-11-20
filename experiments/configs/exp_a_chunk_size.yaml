@@ -1,0 +1,53 @@
+name: "Ablation A: Chunk Size"
+description: "Testing impact of chunk size on retrieval quality"
+
+# Base config - varies only chunk_size
+base_config:
+  corpus:
+    path: "data/corpus"
+
+  embeddings:
+    model: "all-MiniLM-L6-v2"
+
+  retrieval:
+    top_k: 5
+    vector_store_path: "./chroma_db_a"
+
+  memory:
+    stm:
+      enabled: true
+      max_tokens: 2000
+      strategy: "rolling"
+
+    ltm:
+      enabled: true
+      storage_path: "ltm_a.db"
+
+    entity:
+      enabled: true
+      storage_path: "entities_a.json"
+
+  agent:
+    model: "claude-sonnet-4-20250514"
+    max_tokens: 1500
+    temperature: 0.0
+
+# Configurations to test
+configs:
+  - name: "chunk_256"
+    chunking:
+      strategy: "fixed"
+      size: 256
+      overlap: 25
+
+  - name: "chunk_512"
+    chunking:
+      strategy: "fixed"
+      size: 512
+      overlap: 50
+
+  - name: "chunk_1024"
+    chunking:
+      strategy: "fixed"
+      size: 1024
+      overlap: 100

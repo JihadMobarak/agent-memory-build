@@ -1,0 +1,8 @@
+{
+  "q1": "Machine learning has three main types: supervised learning (training with labeled data), unsupervised learning (finding patterns in unlabeled data), and reinforcement learning (learning through interaction and rewards).",
+  "q2": "Deep learning uses multiple hidden layers in neural networks to learn complex patterns. It includes CNNs for image processing, RNNs for sequential data, and transformers for NLP.",
+  "q3": "Key NLP tasks include tokenization, part-of-speech tagging, named entity recognition, sentiment analysis, and machine translation.",
+  "q4": "The data science workflow consists of: define problem, collect data, explore data, prepare data, model, evaluate, deploy, and monitor.",
+  "q5": "Computer vision enables machines to understand visual information. Main tasks include image classification, object detection, and segmentation.",
+  "q6": "Key components of reinforcement learning are: agent (learns and makes decisions), environment (the world), state (current situation), action (available moves), reward (feedback), and policy (strategy for action selection)."
+}

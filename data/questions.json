@@ -1,0 +1,44 @@
+[
+  {
+    "id": "q1",
+    "question": "What are the main types of machine learning?",
+    "gold_chunks": [
+      "doc_1_machine_learning_chunk_0"
+    ]
+  },
+  {
+    "id": "q2",
+    "question": "What is deep learning and what are its applications?",
+    "gold_chunks": [
+      "doc_2_neural_networks_chunk_0"
+    ]
+  },
+  {
+    "id": "q3",
+    "question": "What are key tasks in natural language processing?",
+    "gold_chunks": [
+      "doc_3_nlp_basics_chunk_0"
+    ]
+  },
+  {
+    "id": "q4",
+    "question": "What are the steps in a data science workflow?",
+    "gold_chunks": [
+      "doc_4_data_science_chunk_0"
+    ]
+  },
+  {
+    "id": "q5",
+    "question": "What is computer vision and its applications?",
+    "gold_chunks": [
+      "doc_5_computer_vision_chunk_0"
+    ]
+  },
+  {
+    "id": "q6",
+    "question": "What are the key components of reinforcement learning?",
+    "gold_chunks": [
+      "doc_6_reinforcement_learning_chunk_0"
+    ]
+  }
+]

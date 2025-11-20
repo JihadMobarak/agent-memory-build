@@ -1,0 +1,66 @@
+name: "Ablation D: Memory Policy"
+description: "Comparing STM-only vs STM+LTM configurations"
+
+base_config:
+  corpus:
+    path: "data/corpus"
+
+  chunking:
+    strategy: "fixed"
+    size: 512
+    overlap: 50
+
+  embeddings:
+    model: "all-MiniLM-L6-v2"
+
+  retrieval:
+    top_k: 5
+    vector_store_path: "./chroma_db_d"
+
+  agent:
+    model: "claude-sonnet-4-20250514"
+    max_tokens: 1500
+    temperature: 0.0
+
+configs:
+  - name: "stm_only"
+    memory:
+      stm:
+        enabled: true
+        max_tokens: 2000
+        strategy: "rolling"
+
+      ltm:
+        enabled: false
+
+      entity:
+        enabled: true
+        storage_path: "entities_d_stm.json"
+
+  - name: "stm_plus_ltm"
+    memory:
+      stm:
+        enabled: true
+        max_tokens: 2000
+        strategy: "rolling"
+
+      ltm:
+        enabled: true
+        storage_path: "ltm_d.db"
+
+      entity:
+        enabled: true
+        storage_path: "entities_d_full.json"
+
+  - name: "ltm_only"
+    memory:
+      stm:
+        enabled: false
+
+      ltm:
+        enabled: true
+        storage_path: "ltm_d_only.db"
+
+      entity:
+        enabled: true
+        storage_path: "entities_d_ltm.json"

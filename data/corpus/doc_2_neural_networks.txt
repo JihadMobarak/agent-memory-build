@@ -1,0 +1,15 @@
+Neural Networks and Deep Learning
+
+Neural networks are computational systems inspired by biological neural networks. They consist of interconnected nodes (neurons) organized in layers.
+
+Architecture:
+- Input Layer: Receives data
+- Hidden Layers: Process information
+- Output Layer: Produces predictions
+
+Deep learning uses multiple hidden layers to learn complex patterns. Common architectures include:
+- Convolutional Neural Networks (CNN): For image processing
+- Recurrent Neural Networks (RNN): For sequential data
+- Transformers: For natural language processing
+
+Training uses backpropagation to adjust weights and minimize loss.

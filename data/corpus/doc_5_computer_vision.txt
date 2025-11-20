@@ -1,0 +1,18 @@
+Computer Vision Overview
+
+Computer vision enables machines to understand and analyze visual information from images and videos.
+
+Main Tasks:
+- Image classification: Categorizing images
+- Object detection: Finding and locating objects
+- Semantic segmentation: Pixel-level classification
+- Instance segmentation: Identifying individual objects
+- Image generation: Creating new images
+
+Techniques:
+- Feature extraction: Identifying important patterns
+- CNNs: Most common architecture
+- Transfer learning: Using pre-trained models
+- Data augmentation: Increasing training data
+
+Applications include medical imaging, autonomous vehicles, surveillance, and retail analytics.

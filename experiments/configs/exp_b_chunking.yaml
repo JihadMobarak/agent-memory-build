@@ -1,0 +1,45 @@
+name: "Ablation B: Chunking Strategy"
+description: "Comparing fixed vs recursive chunking strategies"
+
+base_config:
+  corpus:
+    path: "data/corpus"
+
+  chunking:
+    size: 512
+    overlap: 50
+
+  embeddings:
+    model: "all-MiniLM-L6-v2"
+
+  retrieval:
+    top_k: 5
+    vector_store_path: "./chroma_db_b"
+
+  memory:
+    stm:
+      enabled: true
+      max_tokens: 2000
+      strategy: "rolling"
+
+    ltm:
+      enabled: true
+      storage_path: "ltm_b.db"
+
+    entity:
+      enabled: true
+      storage_path: "entities_b.json"
+
+  agent:
+    model: "claude-sonnet-4-20250514"
+    max_tokens: 1500
+    temperature: 0.0
+
+configs:
+  - name: "fixed_chunking"
+    chunking:
+      strategy: "fixed"
+
+  - name: "recursive_chunking"
+    chunking:
+      strategy: "recursive"

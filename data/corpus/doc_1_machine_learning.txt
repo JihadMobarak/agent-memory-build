@@ -1,0 +1,12 @@
+Machine Learning Fundamentals
+
+Machine learning is a subset of artificial intelligence that enables systems to learn and improve from experience without being explicitly programmed. It focuses on developing algorithms that can access data and learn from it.
+
+Key Concepts:
+- Supervised Learning: Training with labeled data
+- Unsupervised Learning: Finding patterns in unlabeled data
+- Reinforcement Learning: Learning through interaction and rewards
+
+Applications include image recognition, natural language processing, recommendation systems, and autonomous vehicles.
+
+The process involves: data collection, preprocessing, feature engineering, model training, evaluation, and deployment.

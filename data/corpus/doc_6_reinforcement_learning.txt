@@ -1,0 +1,19 @@
+Reinforcement Learning Principles
+
+Reinforcement learning (RL) trains agents to make sequences of decisions by rewarding desired behaviors and punishing undesired ones.
+
+Key Components:
+- Agent: Learns and makes decisions
+- Environment: The world the agent interacts with
+- State: Current situation
+- Action: Available moves
+- Reward: Feedback signal
+- Policy: Strategy for action selection
+
+Algorithms:
+- Q-Learning: Learning action values
+- Policy Gradient: Direct policy optimization
+- Actor-Critic: Combining value and policy methods
+- Deep RL: Using neural networks
+
+Applications: Game playing, robotics, autonomous systems, resource optimization.
